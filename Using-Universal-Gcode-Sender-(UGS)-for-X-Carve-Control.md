@@ -9,6 +9,6 @@ Since **UGS** is a Java app, it should run on any platform, including Linux:
 * Unpack the download and copy the **UniversalGcodeSender.jar** file onto your desktop.
 * Connect your computer to the X-Carve with a USB cable and power up the machine.
 * Double click the 'jar' file to start **UGS**.
-* Connect UGS to the X-Carve over the USB serial port at a baud rate of 115200 with the **GRBL** firmware profile.
+  * Connect UGS to the X-Carve over the USB serial port at a baud rate of 115200 with the **GRBL** firmware profile.
   * You should get a **GRBL** prompt in the **UGS** console window.
   * Use the jog buttons in the **Machine Control** tab to test the X-Carve gantry movement.
