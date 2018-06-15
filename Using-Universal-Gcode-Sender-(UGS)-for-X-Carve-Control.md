@@ -1,5 +1,5 @@
 # What is it?
-A full featured gcode platform used for interfacing with advanced CNC controllers like GRBL and TinyG. **[UGS](https://winder.github.io/ugs_website/)** is a self-contained Java application which includes all external dependencies, that means if you have the Java Runtime Environment setup UGS provides the rest.
+A full featured gcode platform used for interfacing with advanced CNC controllers like GRBL and TinyG. **[UGS](https://winder.github.io/ugs_website/)** is a self-contained Java application which includes all external dependencies (that means if you have the Java Runtime Environment setup, UGS provides the rest).
 # How do I use it?
 Since **UGS** is a Java app, it should run on any platform, including Linux:
 * Install or update Java (Version 7 or greater) on your computer.
