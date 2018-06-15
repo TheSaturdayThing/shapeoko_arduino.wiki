@@ -1,1 +1,0 @@
-See the [Inventables](https://www.inventables.com/technologies/easel) site.
