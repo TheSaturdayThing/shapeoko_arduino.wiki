@@ -5,6 +5,7 @@
 * Label X/Y/Z limit switches at Protoshield
 * Test switch actuation status using '?' command via Arduino serial monitor
 * Check sense resistor values on Pololu driver boards
+  * https://github.com/TheSaturdayThing/shapeoko_arduino/tree/master/Electronics/Stepper%20Controller/Pololu
 * Install BuildLog shield and re-calibrate drivers for 1.0 amp output with motors disconnected
 * Connect motors
 * Use UGS to
