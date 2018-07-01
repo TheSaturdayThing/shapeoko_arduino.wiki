@@ -1,6 +1,27 @@
 # Welcome to the shapeoko_arduino wiki!
 
-## Conversion from Shapeoko-1 to 2015 X-Carve
+## TO DO (updated 7/1/18)
+* Add more photo documentation to Wiki
+* Label X/Y/Z limit switches at Protoshield
+* Test switch actuation status using '?' command via Arduino serial monitor
+* Check sense resistor values on Pololu driver boards
+* Install BuildLog shield and re-calibrate drivers for 1.0 amp output with motors disconnected
+* Connect motors
+* Use UGS to
+  * Jog motors / check direction
+  * Check for limit switch polarity
+  * Update Arduino setting as needed
+* Run Easel test carve in mid-air (validates motor direction, limit switches, homing function)
+* Install pen holder and set Easel test carve to minimum material thickness and test plotting
+* Make plans for next steps.
+  * Add dust collection
+  * Install Dremel
+  * Run actual 3D carve
+
+## Usage guides
+* See sidebar
+
+## Images of conversion from Shapeoko-1 to 2015 X-Carve
 
 (put our photo here)
 
@@ -18,5 +39,4 @@
 
 [2016 X-Carve Website](http://x-carve-instructions.inventables.com/500mm/)
 
-## Usage guides
-* See sidebar
+
