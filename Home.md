@@ -1,9 +1,9 @@
 # Welcome to the shapeoko_arduino wiki!
-  * GitHub: https://tinyurl.com/ycygwg6o
-  * QR Code: 
 
-  * WikitDot: https://tinyurl.com/y8rmgwjf
-  * QR Code:
+GitHub: https://tinyurl.com/ycygwg6o! ![](https://github.com/TheSaturdayThing/shapeoko_arduino/blob/master/Images/Shapeoko%20GitHub%20QR.png)
+
+WikiDot: https://tinyurl.com/y8rmgwjf ![](https://github.com/TheSaturdayThing/shapeoko_arduino/blob/master/Images/Shapeoko%20WikiDot%20QR.png) 
+
 
 ## TO DO (updated 9/15/18)
 * Add more photo documentation to Wiki
